@@ -121,7 +121,7 @@ export default function Footer() {
             </a>
 
             <a
-              href="https://wa.me/919876043210"
+              href="https://wa.me/91 1906043210"
               target="_blank"
               rel="noreferrer"
               className="text-gray-400 hover:text-green-400 hover:scale-125 transition-all duration-300"

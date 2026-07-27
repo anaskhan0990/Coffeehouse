@@ -84,7 +84,7 @@ export default function Contact() {
                 className="flex items-center space-x-3 text-amber-200 hover:text-amber-400 transition-colors"
               >
                 <Phone className="w-4 h-4 text-amber-500" />
-                <span className="text-sm font-medium">+91 9876043210</span>
+                <span className="text-sm font-medium">+91 1906043210</span>
               </a>
 
               <a
